@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waffle Wheels — 3D Racing</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="hud-speed" class="hud-box">0 km/h</div>
+    <div id="hud-lap" class="hud-box">Level 1</div>
+    <div id="hud-time" class="hud-box">0:00.00</div>
+    <div id="hud-status" class="hud-box"></div>
+    <div id="hud-best" class="hud-box">Best: --:--.--</div>
+  </div>
+  <div id="hint">WASD / arrows to drive · Space handbrake · R reset · Green arch = boost, red arch = slow</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
